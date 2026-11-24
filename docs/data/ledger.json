@@ -7369,8 +7369,59 @@
      "win_rate": 0.6667
     }
    }
+  },
+  "2026-11-23": {
+   "model_sha": "aa664ca",
+   "mode": "forward",
+   "strat": {
+    "model_dir": {
+     "n": 280,
+     "gross": -48.6747,
+     "net": -87.8747,
+     "wins": 131,
+     "avg_gross": -0.1738,
+     "avg_net": -0.3138,
+     "win_rate": 0.4679
+    },
+    "model_fade": {
+     "n": 280,
+     "gross": 48.6747,
+     "net": 9.4747,
+     "wins": 136,
+     "avg_gross": 0.1738,
+     "avg_net": 0.0338,
+     "win_rate": 0.4857
+    },
+    "mark_top": {
+     "n": 23,
+     "gross": -6.4325,
+     "net": -9.6525,
+     "wins": 12,
+     "avg_gross": -0.2797,
+     "avg_net": -0.4197,
+     "win_rate": 0.5217
+    },
+    "control_random": {
+     "n": 784,
+     "gross": 0.093,
+     "net": -109.667,
+     "wins": 372,
+     "avg_gross": 0.0001,
+     "avg_net": -0.1399,
+     "win_rate": 0.4745
+    },
+    "alert_event": {
+     "n": 33,
+     "gross": -73.3332,
+     "net": -77.9532,
+     "wins": 2,
+     "avg_gross": -2.2222,
+     "avg_net": -2.3622,
+     "win_rate": 0.0606
+    }
+   }
   }
  },
- "updated_at": "2026-11-23T13:19:46Z",
+ "updated_at": "2026-11-24T14:01:15Z",
  "freeze_date": "2026-08-11"
 }
